@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0072-edit-distance) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
