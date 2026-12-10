@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0200-number-of-islands) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3904-smallest-stable-index-ii) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0138-copy-list-with-random-pointer](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0138-copy-list-with-random-pointer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [2295-replace-elements-in-an-array](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -159,5 +161,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
