@@ -75,18 +75,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0543-diameter-of-binary-tree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0200-number-of-islands) |
+| [0543-diameter-of-binary-tree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0543-diameter-of-binary-tree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Algorithm X
@@ -163,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
