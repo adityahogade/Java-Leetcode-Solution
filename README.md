@@ -209,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0538-convert-bst-to-greater-tree](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/0538-convert-bst-to-greater-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/adityahogade/Java-Leetcode-Solution/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
