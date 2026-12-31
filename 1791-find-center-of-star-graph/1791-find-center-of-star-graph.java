@@ -1,13 +1,11 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int ans1=edges[0][0];
-        int ans2=edges[0][1];
-
-        for(int i=1;i<edges.length;i++){
-            if(edges[i][0]!=ans1 && edges[i][1]!=ans1) ans1=-1;
-            if(edges[i][0]!=ans2 && edges[i][1]!=ans2) ans2=-1;
+        if(edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]){
+            return edges[0][0];
         }
-        return Math.max(ans1,ans2);
+        else{
+            return edges[0][1];
+        }
         
     }
 }
